@@ -77,4 +77,4 @@ footer { display: flex; justify-content: space-between; align-items: center; gap
 .planned-platforms { margin-top: .85rem; }
 .planned-platforms p { margin-bottom: .35rem; font-size: .875rem; }
 .platform-badges { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
-.platform-badges img { display: block; width: auto; height: 32px; max-width: 100%; object-fit: contain; }
+.platform-badges img { display: block; width: auto; height: 35px; max-width: 100%; object-fit: contain; }
