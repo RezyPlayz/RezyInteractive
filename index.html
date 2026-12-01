@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Games and development previews from indie game studio Rezy Interactive.">
+<meta name="theme-color" content="#13231f">
+<title>Rezy Interactive</title>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap header-inner">
+    <a href="#home" class="brand"><span class="monogram" aria-hidden="true">R</span> Rezy Interactive</a>
+    <span class="greeting">Merry Christmas</span>
+  </div>
+  <div class="wire" id="lights" aria-hidden="true"></div>
+</header>
+<div class="wrap layout">
+  <nav aria-label="Main navigation" class="tabs">
+    <button id="menu" aria-expanded="false" aria-controls="links" hidden>Menu</button>
+    <div id="links">
+      <a href="#home">Home</a><a href="#games">Games</a><a href="#sneak-peeks">Sneak Peeks</a><a href="#about">About</a>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <section class="page" id="home" aria-labelledby="home-title">
+      <div class="hero">
+        <canvas id="winter" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <p class="label">Independent game studio</p>
+          <h1 tabindex="-1" id="home-title">Rezy Interactive</h1>
+          <p>From a chatty llama to a forest you might want to stay out of. See what we’re making this winter.</p>
+          <a class="button" href="#sneak-peeks">See sneak peeks</a>
+        </div>
+      </div>
+      <div class="section-heading"><h2>In Development</h2><a href="#games">View all games</a></div>
+      <div class="cards">
+        <article><div class="card-banner llama"><span aria-hidden="true">❋</span></div><div class="card-body"><h3>Talking Leo Llama</h3><p>Meet Leo, a chatty llama with a big personality and plenty of reactions to discover.</p><a href="#leo">Meet Leo</a></div></article>
+        <article><div class="card-banner forest"><span aria-hidden="true">▲</span></div><div class="card-body"><h3>Execution Forest</h3><p>A forest horror game where heavy fog hides what’s moving between the trees.</p><a href="#execution">Enter the forest</a></div></article>
+      </div>
+    </section>
+    <section class="page inner" id="games" aria-labelledby="games-title">
+      <h1 tabindex="-1" id="games-title">Games</h1>
+      <div class="cards">
+        <article><div class="card-banner llama"><span aria-hidden="true">❋</span></div><div class="card-body"><h2>Talking Leo Llama</h2><p>An Android game where Leo repeats your voice and reacts when you feed or pet him.</p><a href="#leo">Read the sneak peek</a></div></article>
+        <article><div class="card-banner forest"><span aria-hidden="true">▲</span></div><div class="card-body"><h2>Execution Forest</h2><p>An in-development horror game set in a foggy forest.</p><a href="#execution">Read the sneak peek</a></div></article>
+        <article><div class="card-body"><h2>Wildscape</h2><p>An in-development survival game set across mountains, plains, rivers, and forests.</p></div></article>
+      </div>
+    </section>
+    <section class="page inner" id="sneak-peeks" aria-labelledby="peeks-title">
+      <h1 tabindex="-1" id="peeks-title">Sneak Peeks</h1>
+      <details id="leo" open><summary>Christmas with Leo</summary><p>We’re planning a Christmas update for Talking Leo Llama, with snow, a festive hat for Leo, lights, a tree, and seasonal messages.</p></details>
+      <details id="execution" open><summary>Something moves in Execution Forest</summary><p>Heavy fog closes in around a forest road and a tunnel. Somewhere in the trees, a creature called Remains is waiting.</p></details>
+    </section>
+    <section class="page inner" id="about" aria-labelledby="about-title">
+      <h1 tabindex="-1" id="about-title">About Rezy Interactive</h1>
+      <p>Rezy Interactive is an independent game studio making games across horror, survival, and character-driven play.</p>
+      <p>Our game code is written by hand.</p>
+    </section>
+  </main>
+  <footer><span>© Rezy Interactive</span><button type="button" id="snow" aria-pressed="true" hidden>Snow on</button></footer>
+</div>
+</body>
+</html>
