@@ -73,3 +73,8 @@ footer { display: flex; justify-content: space-between; align-items: center; gap
 @media (max-width: 600px) {
   .slender-screenshots { grid-template-columns: 1fr; }
 }
+
+.planned-platforms { margin-top: .85rem; }
+.planned-platforms p { margin-bottom: .35rem; font-size: .875rem; }
+.platform-badges { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.platform-badges img { display: block; width: auto; height: 36px; max-width: 100%; object-fit: contain; }
